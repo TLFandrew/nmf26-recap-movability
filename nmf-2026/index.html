@@ -49,6 +49,10 @@ figcaption{font-size:14px;color:var(--soft)}
 .card{background:var(--tint);border-radius:28px;padding:clamp(24px,5vw,48px)}
 .row{display:flex;flex-wrap:wrap;gap:32px;align-items:center}
 .row>*{flex:1 1 320px;min-width:0}
+.scrollx{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media (max-width:640px){.scrollx img{width:1000px!important;max-width:none}}
+.crowd{aspect-ratio:1800/499}
+@media (max-width:640px){.crowd{aspect-ratio:4/3;object-position:30% 50%}}
 .logos{display:flex;flex-wrap:wrap;align-items:center;gap:20px 32px}
 .big{display:flex;flex-direction:column;gap:6px;border-left:4px solid var(--accent);padding:4px 0 4px 20px}
 .big .num{font-size:clamp(48px,11vw,72px);color:var(--accent)}
@@ -132,6 +136,35 @@ figcaption{font-size:14px;color:var(--soft)}
 </div>
 </section>
 
+<!-- 2b. TRANSIT MESSAGING -->
+<section style="padding-top:8px">
+<div class="wrap">
+<div style="display:flex;flex-direction:column;gap:12px">
+<p class="eyebrow">Transit creative, signage and ads</p>
+<h2>Making the car-free option easy to see.</h2>
+<p class="lede">The GoGrant funded the transit creative, the shuttle signage and a paid social campaign, so guests saw their car-free options before they left home and again when they arrived.</p>
+</div>
+<div class="card" style="display:flex;flex-direction:column;gap:14px">
+<h3 style="font-size:clamp(22px,4.5vw,28px);line-height:1.2">Shuttle signage</h3>
+<p style="color:var(--muted);max-width:820px">A-frame signs at the Lakeline Station stop and the Reed Elementary park-and-ride, shown above, marked the shuttle, promised a maximum 15-minute wait, and carried Movability credit. Each sign had QR codes to the NightMarket.fun Passport app and to Cedar Park's LiNK rideshare program.</p>
+</div>
+<div class="card" style="display:flex;flex-direction:column;gap:20px">
+<div style="display:flex;flex-direction:column;gap:12px">
+<h3 style="font-size:clamp(22px,4.5vw,28px);line-height:1.2">Transit awareness ads</h3>
+<p style="color:var(--muted);max-width:760px">The campaign's ads carried the same transit message: "Skip the parking lot drama. Ticket holders can ride the Red Line and NightMarket shuttle for free, and Cedar Park locals can take advantage of LiNK."</p>
+</div>
+<div class="grid">
+<div class="tile line"><p class="num">213,250</p><p>impressions, October 21 to November 14</p></div>
+<div class="tile line"><p class="num">175</p><p>ticket purchases tracked to the campaign in Meta Ads Manager</p></div>
+</div>
+<figure>
+<div class="scrollx"><img src="/assets/transit-ads.jpg" alt="Four NightMarket.fun Facebook and Instagram ads, each with the transit message highlighted" style="width:100%;height:auto"></div>
+<figcaption>Four of the campaign's ads, with the transit message highlighted.</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
 <!-- 3. MEASURED IMPACT -->
 <section class="dark">
 <div class="wrap">
@@ -140,6 +173,10 @@ figcaption{font-size:14px;color:var(--soft)}
 <h2>What guests told us about their trip.</h2>
 <p class="lede">Measured from guests who logged a trip in the Passport app.</p>
 </div>
+<figure>
+<img src="/assets/crowd-night.jpg" alt="A large crowd at night among the NightMarket.fun vendor tents and dining tables at Lakeline Park" class="crowd" style="width:100%;border-radius:24px;object-fit:cover">
+<figcaption>About 2,500 guests made their way to Lakeline Park on November 14.</figcaption>
+</figure>
 <div class="grid">
 <div class="tile solid"><p class="num">84</p><p>trips logged</p></div>
 <div class="tile solid"><p class="num">36</p><p>ZIP codes</p></div>
